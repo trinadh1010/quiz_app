@@ -1,0 +1,26 @@
+
+/* Footer */
+
+footer,
+.footer {
+  padding: 25px;
+  text-align: center;
+  color: #64748b;
+  font-size: 14px;
+  background: white;
+  margin-top: auto;
+}
+
+.footer-content h3 {
+  margin-bottom: 10px;
+}
+
+.footer-content p {
+  color: #64748b;
+  margin: 8px 0;
+}
+
+.footer-copyright {
+  font-size: 13px;
+  margin-top: 20px;
+}
